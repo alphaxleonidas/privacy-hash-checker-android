@@ -7,12 +7,12 @@ Android firefox that scans file hashes on virustotal. **No File Upload**
 
 <p float="left">
   <img
-    src="[https://addons.mozilla.org/user-media/previews/thumbs/372/372080.jpg?modified=1778611330](https://github.com/user-attachments/assets/a41acf86-20ba-41b6-9d05-63103f2d065e)"
-    height="auto"
+    src="https://github.com/user-attachments/assets/a41acf86-20ba-41b6-9d05-63103f2d065e"
+    width="25%"
   />
   <img
-    src="[https://addons.mozilla.org/user-media/previews/thumbs/372/372081.jpg?modified=1778611330](https://github.com/user-attachments/assets/f0a69c68-1da8-4118-8752-1dfd17ce9034)"
-    height="auto"
+    src="https://github.com/user-attachments/assets/f0a69c68-1da8-4118-8752-1dfd17ce9034"
+    width="25%"
   />
 </p>
 
