@@ -1,6 +1,21 @@
 # privacy-hash-checker-android
 Android firefox that scans file hashes on virustotal. **No File Upload**
 
+## Features
+- Let's you search the filehash on virustotal. And prevent uploading in case the file is not in their database. (saves bandwidth)
+
+
+<p float="left">
+  <img
+    src="[https://addons.mozilla.org/user-media/previews/thumbs/372/372080.jpg?modified=1778611330](https://github.com/user-attachments/assets/a41acf86-20ba-41b6-9d05-63103f2d065e)"
+    height="auto"
+  />
+  <img
+    src="[https://addons.mozilla.org/user-media/previews/thumbs/372/372081.jpg?modified=1778611330](https://github.com/user-attachments/assets/f0a69c68-1da8-4118-8752-1dfd17ce9034)"
+    height="auto"
+  />
+</p>
+
 ## Download & Install
 
 <a href="https://addons.mozilla.org/en-US/firefox/addon/privacy-hash-checker-android/"><img src="https://blog.mozilla.org/addons/files/2020/04/get-the-addon-fx-apr-2020.svg" alt='Get the Extension on Firefox' height="75"></a>
@@ -44,6 +59,10 @@ Android firefox that scans file hashes on virustotal. **No File Upload**
 https://www.virustotal.com/gui/search?query=%s
 ```
 Now you can scan the link using virustotal as a search engine. 
+
+# Issues
+- Auto check downloaded files does not work on Android.
+- Even a new tab is not opened unless the extension is clicked manually in Three dots > Extensions > Privacy Hash Checker
 
 # Rough Work
 
