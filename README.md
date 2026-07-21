@@ -33,7 +33,7 @@ Android firefox that scans file hashes on virustotal. **No File Upload**
 
 - Enable debug menu:
   
-  Open Firefox > Settings > About Firefox. Click on the Firefox logo 5 times > Enables Debug menu. 
+  Open `Firefox > Settings > About Firefox`. Click on the Firefox logo 5 times > Enables Debug menu. 
 
 - Disable signatures for extensions:[only needed if the file is unsigned]
 
