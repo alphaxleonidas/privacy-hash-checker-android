@@ -9,6 +9,8 @@ Android firefox that scans file hashes on virustotal. **No File Upload**
 
 <a href="https://addons.mozilla.org/en-US/firefox/addon/privacy-hash-checker-android/"><img src="https://blog.mozilla.org/addons/files/2020/04/get-the-addon-fx-apr-2020.svg" alt='Get the Extension on Firefox' height="75"></a>
 
+## Screenshots
+
 <p float="left">
   <img
     src="https://github.com/user-attachments/assets/a41acf86-20ba-41b6-9d05-63103f2d065e"
