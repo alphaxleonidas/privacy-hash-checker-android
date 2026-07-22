@@ -5,6 +5,10 @@ Android firefox that scans file hashes on virustotal. **No File Upload**
 - Let's you search the filehash on virustotal. And prevent uploading in case the file is not in their database. (saves bandwidth)
 
 
+## Download & Install
+
+<a href="https://addons.mozilla.org/en-US/firefox/addon/privacy-hash-checker-android/"><img src="https://blog.mozilla.org/addons/files/2020/04/get-the-addon-fx-apr-2020.svg" alt='Get the Extension on Firefox' height="75"></a>
+
 <p float="left">
   <img
     src="https://github.com/user-attachments/assets/a41acf86-20ba-41b6-9d05-63103f2d065e"
@@ -16,9 +20,6 @@ Android firefox that scans file hashes on virustotal. **No File Upload**
   />
 </p>
 
-## Download & Install
-
-<a href="https://addons.mozilla.org/en-US/firefox/addon/privacy-hash-checker-android/"><img src="https://blog.mozilla.org/addons/files/2020/04/get-the-addon-fx-apr-2020.svg" alt='Get the Extension on Firefox' height="75"></a>
 
 <!--
 <a href="https://chrome.google.com/webstore/detail/i-still-dont-care-about-c/edibdbjcniadpccecjdfdjjppcpchdlm"><img src="https://developer.chrome.com/static/docs/webstore/branding/image/HRs9MPufa1J1h5glNhut.png" alt="Get the Extension on Chrome" height="75" style="border: 1px solid transparent; border-radius:6px;"></a>
